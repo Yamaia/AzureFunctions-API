@@ -1,0 +1,18 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "FUNCTIONS_EXTENSION_VERSION": "~4",
+
+    "COSMOS_DB_CONNECTION": "AccountEndpoint=https://SEU_COSMOS.documents.azure.com:443/;AccountKey=SUA_CHAVE;",
+    "COSMOS_DB_NAME": "serverless_db",
+
+    "STORAGE_CONNECTION": "DefaultEndpointsProtocol=https;AccountName=SEU_STORAGE;AccountKey=SUA_KEY;",
+
+    "APPINSIGHTS_INSTRUMENTATIONKEY": "SUA_INSTRUMENTATION_KEY"
+  },
+  "Host": {
+    "CORS": "*"
+  }
+}
